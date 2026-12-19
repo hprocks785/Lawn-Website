@@ -10,22 +10,22 @@ const cards: { title: string; lines: string[]; photo: Photo }[] = [
       "A beautiful setting for traditional and contemporary Indian weddings.",
       "Space for memorable wedding ceremonies and celebrations.",
     ],
-    photo: photos.wedding,
+    photo: photos.lawn,
   },
   {
     title: "Wedding Receptions",
     lines: ["An elegant environment for welcoming guests and celebrating together."],
-    photo: photos.reception,
+    photo: photos.lights,
   },
   {
     title: "Family Functions",
     lines: ["A welcoming destination for birthdays, anniversaries, and family gatherings."],
-    photo: photos.family,
+    photo: photos.tables,
   },
   {
     title: "Social & Community Events",
     lines: ["A venue for special gatherings and celebrations."],
-    photo: photos.community,
+    photo: photos.entrance,
   },
 ];
 

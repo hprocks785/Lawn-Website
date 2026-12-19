@@ -32,6 +32,7 @@ export function GallerySection() {
         <SectionHeading
           eyebrow="Photo Gallery"
           title="Glimpses of Beautiful Celebrations"
+          intro="Real photographs of Harsh Lawn — from our floral entrance and mandap to evening stage celebrations."
         />
 
         <ul className="mx-auto mt-16 max-w-5xl columns-1 gap-3 sm:columns-2 sm:gap-5">
@@ -42,7 +43,7 @@ export function GallerySection() {
                   type="button"
                   onClick={() => setIndex(i)}
                   aria-label={`View photo: ${item.caption}`}
-                  className="group relative block w-full overflow-hidden bg-emerald-deep outline-offset-4 focus-visible:outline-2 focus-visible:outline-gold-deep"
+                  className="group relative block w-full overflow-hidden border border-gold/25 bg-emerald-deep shadow-luxe outline-offset-4 transition-colors duration-500 hover:border-gold/60 focus-visible:outline-2 focus-visible:outline-gold-deep"
                   style={{ aspectRatio: `${item.photo.width} / ${item.photo.height}` }}
                 >
                   <img
@@ -55,13 +56,17 @@ export function GallerySection() {
                   />
                   <span
                     aria-hidden
-                    className="absolute inset-0 bg-linear-to-t from-emerald-deep/80 via-transparent to-transparent opacity-0 transition-opacity duration-500 group-hover:opacity-100 group-focus-visible:opacity-100"
+                    className="absolute inset-0 bg-linear-to-t from-emerald-deep/85 via-emerald-deep/15 to-transparent opacity-80 transition-opacity duration-500 group-hover:opacity-100 group-focus-visible:opacity-100"
                   />
-                  <span className="absolute inset-x-0 bottom-0 flex translate-y-3 items-center justify-between gap-3 p-4 text-left text-ivory opacity-0 transition-all duration-500 group-hover:translate-y-0 group-hover:opacity-100 group-focus-visible:translate-y-0 group-focus-visible:opacity-100">
-                    <span className="min-w-0 truncate font-display text-lg tracking-[0.06em]">
+                  <span
+                    aria-hidden
+                    className="pointer-events-none absolute inset-3 border border-gold/0 transition-colors duration-500 group-hover:border-gold/45 group-focus-visible:border-gold/45"
+                  />
+                  <span className="absolute inset-x-0 bottom-0 flex items-center justify-between gap-3 p-4 text-left text-ivory transition-transform duration-500 sm:p-5">
+                    <span className="min-w-0 truncate font-display text-lg tracking-[0.06em] sm:text-xl">
                       {item.caption}
                     </span>
-                    <Expand aria-hidden className="size-4 shrink-0 text-gold" />
+                    <Expand aria-hidden className="size-4 shrink-0 text-gold transition-transform duration-300 group-hover:scale-110" />
                   </span>
                 </button>
               </Reveal>
